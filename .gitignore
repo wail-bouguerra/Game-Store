@@ -1,0 +1,18 @@
+# Ignore build outputs everywhere
+bin/
+obj/
+
+# User and IDE settings
+.vscode/
+*.user
+*.suo
+
+# ASP.NET / Blazor temp stuff
+wwwroot/dist/
+wwwroot/css/
+wwwroot/js/
+
+# Node (if you have frontend build)
+node_modules/
+dist/
+build/
